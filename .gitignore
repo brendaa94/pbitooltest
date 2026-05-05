@@ -1,11 +1,10 @@
-# Power BI local/cache
+# Power BI cache/local
 **/.pbi/localSettings.json
 **/.pbi/cache.abf
 
-# Arquivos de usuário
+# Usuário / logs
 *.user
 *.log
 
-# Sistema (Windows)
-Thumbs.db
-Desktop.ini
+# Ignorar PBIX (não usar com PBIP)
+*.pbix
