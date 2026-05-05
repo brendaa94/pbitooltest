@@ -1,0 +1,11 @@
+# Power BI local/cache
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Arquivos de usuário
+*.user
+*.log
+
+# Sistema (Windows)
+Thumbs.db
+Desktop.ini
